@@ -1,12 +1,12 @@
 {
- "price": 48519,
- "dma50": 64343,
- "dma200": 69697,
- "wma200": 68589,
- "rsi14": 31.6,
- "chg7d_pct": 4.7,
- "chg30d_pct": -28.7,
- "price_vs_200dma_pct": -30.4,
+ "price": 47651,
+ "dma50": 64326,
+ "dma200": 69693,
+ "wma200": 68585,
+ "rsi14": 29.6,
+ "chg7d_pct": 2.8,
+ "chg30d_pct": -30.0,
+ "price_vs_200dma_pct": -31.6,
  "weeks_below_200wma": 5,
  "realized_price": 52759.5,
  "mvrv": 1.51,
@@ -23,8 +23,8 @@
  "ibit_chg7d_btc": null,
  "ibit_history": [],
  "stable_supply_busd": 281.1,
- "stable_chg30d_pct": -2.02,
- "funding_3d_avg_pct": -0.0009,
+ "stable_chg30d_pct": -2.04,
+ "funding_3d_avg_pct": -0.0014,
  "funding_venue": "okx",
  "fear_greed": 7,
  "sei": 59,
@@ -663,13 +663,7 @@
  ],
  "issuance_btc_per_day": 450,
  "etf_note": "",
- "alerts_sent": [
-  {
-   "ts": "2026-12-13T06:25:42.052186+00:00",
-   "kind": "structural_add",
-   "text": "Structural add window. Thesis 59/100, price -30.4% vs 200-day, funding -0.0009%, fear 7, ETF streak 0. Long-dated calls. Invalidation: weekly close below $68,589."
-  }
- ],
+ "alerts_sent": [],
  "sources": {
   "price": "ok",
   "coinmetrics": "missing",
@@ -688,5 +682,5 @@
   "ibit": "BTC row not found in holdings CSV",
   "funding_bitmex": "403 Client Error: Forbidden for url: https://www.bitmex.com/api/v1/funding?symbol=XBTUSD&count=9&reverse=true"
  },
- "updated": "2026-12-13T06:25+00:00"
+ "updated": "2026-12-13T23:48+00:00"
 }
