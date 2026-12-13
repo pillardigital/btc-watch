@@ -1,5 +1,10 @@
 [
  {
+  "ts": "2026-12-13T06:25:42.052186+00:00",
+  "kind": "structural_add",
+  "text": "Structural add window. Thesis 59/100, price -30.4% vs 200-day, funding -0.0009%, fear 7, ETF streak 0. Long-dated calls. Invalidation: weekly close below $68,589."
+ },
+ {
   "ts": "2026-12-07T15:22:15.260913+00:00",
   "kind": "structural_add",
   "text": "Structural add window. Thesis 59/100, price -33.2% vs 200-day, funding -0.0006%, fear 6, ETF streak 0. Long-dated calls. Invalidation: weekly close below $68,705."
