@@ -1,12 +1,12 @@
 {
- "price": 44542,
- "dma50": 60788,
+ "price": 44441,
+ "dma50": 60786,
  "dma200": 68982,
  "wma200": 68579,
- "rsi14": 48.4,
- "chg7d_pct": -5.0,
- "chg30d_pct": -29.2,
- "price_vs_200dma_pct": -35.4,
+ "rsi14": 48.2,
+ "chg7d_pct": -5.2,
+ "chg30d_pct": -29.3,
+ "price_vs_200dma_pct": -35.6,
  "weeks_below_200wma": 5,
  "realized_price": 52759.5,
  "mvrv": 1.51,
@@ -23,10 +23,10 @@
  "ibit_chg7d_btc": null,
  "ibit_history": [],
  "stable_supply_busd": 280.0,
- "stable_chg30d_pct": -1.9,
- "funding_3d_avg_pct": 0.0051,
+ "stable_chg30d_pct": -1.88,
+ "funding_3d_avg_pct": 0.0043,
  "funding_venue": "okx",
- "fear_greed": 8,
+ "fear_greed": 10,
  "sei": 59,
  "sei_pillars": [
   {
@@ -702,5 +702,5 @@
   "ibit": "BTC row not found in holdings CSV",
   "funding_bitmex": "403 Client Error: Forbidden for url: https://www.bitmex.com/api/v1/funding?symbol=XBTUSD&count=9&reverse=true"
  },
- "updated": "2026-12-18T05:24+00:00"
+ "updated": "2026-12-18T12:45+00:00"
 }
