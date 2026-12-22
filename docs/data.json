@@ -1,12 +1,12 @@
 {
- "price": 45074,
- "dma50": 58929,
- "dma200": 68709,
- "wma200": 68928,
- "rsi14": 42.1,
- "chg7d_pct": -1.2,
- "chg30d_pct": -25.0,
- "price_vs_200dma_pct": -34.4,
+ "price": 44729,
+ "dma50": 58287,
+ "dma200": 68627,
+ "wma200": 68783,
+ "rsi14": 42.0,
+ "chg7d_pct": 0.9,
+ "chg30d_pct": -26.8,
+ "price_vs_200dma_pct": -34.8,
  "weeks_below_200wma": 6,
  "realized_price": 52759.5,
  "mvrv": 1.51,
@@ -22,11 +22,11 @@
  "ibit_chg1d_btc": null,
  "ibit_chg7d_btc": null,
  "ibit_history": [],
- "stable_supply_busd": 279.1,
- "stable_chg30d_pct": -0.91,
- "funding_3d_avg_pct": 0.0039,
+ "stable_supply_busd": 278.9,
+ "stable_chg30d_pct": -0.97,
+ "funding_3d_avg_pct": 0.0031,
  "funding_venue": "okx",
- "fear_greed": 14,
+ "fear_greed": 12,
  "sei": 59,
  "sei_pillars": [
   {
@@ -646,6 +646,10 @@
   {
    "date": "2026-12-21",
    "sei": 59
+  },
+  {
+   "date": "2026-12-22",
+   "sei": 59
   }
  ],
  "regime": "Deep value",
@@ -714,5 +718,5 @@
   "ibit": "BTC row not found in holdings CSV",
   "funding_bitmex": "403 Client Error: Forbidden for url: https://www.bitmex.com/api/v1/funding?symbol=XBTUSD&count=9&reverse=true"
  },
- "updated": "2026-12-21T23:01+00:00"
+ "updated": "2026-12-22T06:44+00:00"
 }
